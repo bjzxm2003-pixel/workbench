@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-11-27 17:54:58 UTC",
-  "date": "2026-11-28",
+  "last_run": "2026-11-28 16:40:59 UTC",
+  "date": "2026-11-29",
   "candidates": 5,
   "top3": [
     {
-      "title": "易经中最厉害的一卦，读懂的人不到1%",
-      "platform": "抖音",
-      "type": "干货",
-      "metric": "模拟点赞 2200000"
+      "title": "老板当众羞辱老实员工，他回了一句《道德经》，全场安静了",
+      "platform": "快手",
+      "type": "剧情反转",
+      "metric": "模拟点赞 2230000"
     },
     {
-      "title": "孔子一句话，让我戒掉了情绪内耗",
+      "title": "《论语》里最狠的一句话，治好了我三年的精神内耗",
       "platform": "抖音",
-      "type": "口播",
+      "type": "口播金句",
       "metric": "模拟点赞 1860000"
     },
     {
-      "title": "40岁才明白的道理，老祖宗两千年前就说了",
+      "title": "人到中年才明白：真正的高手，都活成了《道德经》里的水",
       "platform": "抖音",
-      "type": "口播",
-      "metric": "模拟点赞 1520000"
+      "type": "口播金句",
+      "metric": "模拟点赞 1420000"
     }
   ],
-  "adapted_title": "道德经：为什么越厉害的人，越懂得“装孙子”？",
-  "report_file": "data/media/reports/guoxue_2026-11-28.md",
+  "adapted_title": "被同事抢功后，我靠《道德经》一句话让老板刮目相看",
+  "report_file": "data/media/reports/guoxue_2026-11-29.md",
   "push": {
     "sent": true
   },
