@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-11-30 20:55:03 UTC",
-  "date": "2026-12-01",
+  "last_run": "2026-12-02 05:30:25 UTC",
+  "date": "2026-12-02",
   "candidates": 5,
   "top3": [
     {
-      "title": "孔子三句话，让我戒掉了情绪内耗",
-      "platform": "抖音",
-      "type": "口播",
-      "metric": "模拟点赞 2200000"
+      "title": "人这辈子，最该看透的3件事！",
+      "platform": "快手",
+      "type": "口播金句",
+      "metric": "模拟点赞 2100000"
     },
     {
-      "title": "爷爷用一盘棋教会我的人生道理，价值百万",
+      "title": "《论语》最狠的一句，点醒无数中年人！",
       "platform": "抖音",
-      "type": "场景演绎",
-      "metric": "模拟点赞 2000000"
+      "type": "口播金句",
+      "metric": "模拟点赞 1850000"
     },
     {
-      "title": "易经64卦，只需记住这3个卦象，人生顺风顺水",
-      "platform": "抖音",
-      "type": "干货",
-      "metric": "模拟点赞 1800000"
+      "title": "老实人总被欺负？老子一句话让你反杀！",
+      "platform": "快手",
+      "type": "剧情反转",
+      "metric": "模拟点赞 1520000"
     }
   ],
-  "adapted_title": "《道德经》三个字，让我低谷翻盘",
-  "report_file": "data/media/reports/guoxue_2026-12-01.md",
+  "adapted_title": "低谷期必看！易经潜龙勿用，让你触底反弹",
+  "report_file": "data/media/reports/guoxue_2026-12-02.md",
   "push": {
     "sent": true
   },
