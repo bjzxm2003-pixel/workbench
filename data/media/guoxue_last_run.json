@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-03 09:55:12 UTC",
-  "date": "2026-12-03",
+  "last_run": "2026-12-04 16:41:46 UTC",
+  "date": "2026-12-05",
   "candidates": 5,
   "top3": [
     {
-      "title": "易经64卦，只有这一卦能让你逆天改命",
+      "title": "易经中最厉害的三句话，读懂改变一生",
       "platform": "抖音",
       "type": "干货",
-      "metric": "模拟点赞 2100000"
+      "metric": "模拟点赞 2200000"
     },
     {
-      "title": "《论语》最狠的一句，读懂少走十年弯路",
+      "title": "人到中年，最通透的活法：二字",
       "platform": "抖音",
       "type": "口播",
-      "metric": "模拟点赞 1860000"
+      "metric": "模拟点赞 1800000"
     },
     {
-      "title": "老板逼我加班，我用了老子这句话，他当场愣住",
-      "platform": "快手",
-      "type": "剧情",
-      "metric": "模拟点赞 1520000"
+      "title": "孔子一句话，让我戒掉了情绪内耗",
+      "platform": "抖音",
+      "type": "口播",
+      "metric": "模拟点赞 1250000"
     }
   ],
-  "adapted_title": "谈判总吃亏？《道德经》三个字让你反败为胜（柔弱胜刚强）",
-  "report_file": "data/media/reports/guoxue_2026-12-03.md",
+  "adapted_title": "道德经：越低谷，越要学水",
+  "report_file": "data/media/reports/guoxue_2026-12-05.md",
   "push": {
     "sent": true
   },
