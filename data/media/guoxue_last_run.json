@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-04 16:41:46 UTC",
-  "date": "2026-12-05",
+  "last_run": "2026-12-05 16:52:30 UTC",
+  "date": "2026-12-06",
   "candidates": 5,
   "top3": [
     {
-      "title": "易经中最厉害的三句话，读懂改变一生",
+      "title": "当你撑不下去的时候，就看看这3句话，瞬间豁然开朗",
+      "platform": "抖音",
+      "type": "口播",
+      "metric": "模拟点赞 2150000"
+    },
+    {
+      "title": "儿媳嫌婆婆做饭难吃，婆婆一句话让全家沉默，这才是大智慧！",
+      "platform": "快手",
+      "type": "剧情",
+      "metric": "模拟点赞 1850000"
+    },
+    {
+      "title": "易经揭秘：2024-2025年，这3个生肖将迎来人生大转折！",
       "platform": "抖音",
       "type": "干货",
-      "metric": "模拟点赞 2200000"
-    },
-    {
-      "title": "人到中年，最通透的活法：二字",
-      "platform": "抖音",
-      "type": "口播",
-      "metric": "模拟点赞 1800000"
-    },
-    {
-      "title": "孔子一句话，让我戒掉了情绪内耗",
-      "platform": "抖音",
-      "type": "口播",
-      "metric": "模拟点赞 1250000"
+      "metric": "模拟点赞 1200000"
     }
   ],
-  "adapted_title": "道德经：越低谷，越要学水",
-  "report_file": "data/media/reports/guoxue_2026-12-05.md",
+  "adapted_title": "低谷期不是绝境，易经告诉你：潜龙勿用，才是翻身的开始",
+  "report_file": "data/media/reports/guoxue_2026-12-06.md",
   "push": {
     "sent": true
   },
