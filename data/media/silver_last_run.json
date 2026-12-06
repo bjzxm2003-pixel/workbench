@@ -1,30 +1,30 @@
 {
-  "last_run": "2026-12-05 17:40:06 UTC",
-  "date": "2026-12-06",
+  "last_run": "2026-12-06 17:36:46 UTC",
+  "date": "2026-12-07",
   "real": 0,
   "sim": 5,
   "top3": [
     {
-      "title": "陪78岁外婆拍了一组写真，评论区都在问：老了以后还能这么酷吗",
-      "platform": "小红书",
-      "sim": true,
-      "metric": "模拟点赞 168000"
-    },
-    {
-      "title": "干了8年养老院院长，说几句行业大实话：子女选院先看这4个角落",
+      "title": "我辞掉大厂工作去养老院上班，干了半年说点真实的",
       "platform": "今日头条",
       "sim": true,
-      "metric": "模拟点赞 154000"
+      "metric": "模拟点赞 98000"
     },
     {
-      "title": "花1800元把爸妈家改了5处，我妈说这是她今年最不唠叨的一个月",
+      "title": "陪78岁奶奶去了一趟老年大学，我被她的课表震住了",
       "platform": "小红书",
       "sim": true,
-      "metric": "模拟点赞 132000"
+      "metric": "模拟点赞 82000"
+    },
+    {
+      "title": "给爸妈家做了3处适老化改造，花了不到2000块，他们再也不怕摔跤了",
+      "platform": "今日头条",
+      "sim": true,
+      "metric": "模拟点赞 56000"
     }
   ],
-  "rewrite_title": "陪78岁外婆拍写真，评论区炸了：原来老了可以这么酷！",
-  "report_file": "data/media/reports/silver_2026-12-06.md",
+  "rewrite_title": "从大厂月薪3万到养老院月薪8千，我图什么？半年后说出真相",
+  "report_file": "data/media/reports/silver_2026-12-07.md",
   "push": {
     "sent": true
   },
