@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-06 16:52:31 UTC",
-  "date": "2026-12-07",
+  "last_run": "2026-12-07 21:30:14 UTC",
+  "date": "2026-12-08",
   "candidates": 5,
   "top3": [
     {
-      "title": "《易经》中最厉害的3个卦，读懂一个就能改命！",
+      "title": "被误解2000年的‘以德报怨’，孔子后半句才是狠人",
       "platform": "抖音",
-      "type": "干货讲解",
-      "metric": "模拟点赞 2200000"
+      "type": "口播",
+      "metric": "模拟点赞 2150000"
     },
     {
-      "title": "老子一句话，解决你99%的烦恼！",
-      "platform": "抖音",
-      "type": "口播金句",
-      "metric": "模拟点赞 1800000"
+      "title": "老板用‘上善若水’PUA我加班，我当场背了下一句",
+      "platform": "快手",
+      "type": "剧情",
+      "metric": "模拟点赞 1870000"
     },
     {
-      "title": "30岁前必看的《论语》金句，让你少走10年弯路！",
+      "title": "四十岁才读懂这段话，可惜明白得太晚",
       "platform": "抖音",
-      "type": "口播金句",
-      "metric": "模拟点赞 1500000"
+      "type": "口播",
+      "metric": "模拟点赞 1560000"
     }
   ],
-  "adapted_title": "《道德经》最反常识的智慧：越柔弱，越强大！",
-  "report_file": "data/media/reports/guoxue_2026-12-07.md",
+  "adapted_title": "道德经最反常识的智慧：越柔软，越强大",
+  "report_file": "data/media/reports/guoxue_2026-12-08.md",
   "push": {
     "sent": true
   },
