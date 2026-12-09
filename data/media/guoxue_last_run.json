@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-08 20:05:42 UTC",
-  "date": "2026-12-09",
+  "last_run": "2026-12-09 23:10:15 UTC",
+  "date": "2026-12-10",
   "candidates": 5,
   "top3": [
     {
-      "title": "算命先生一句话，让赌徒当场下跪",
+      "title": "老公要离婚，婆婆骂我败家，我翻开《道德经》念了一句话，全场沉默",
       "platform": "快手",
-      "type": "剧情反转",
-      "metric": "模拟点赞 2130000"
+      "type": "剧情",
+      "metric": "模拟点赞 2150000"
     },
     {
-      "title": "《论语》里最狠的一句话，骂醒了无数成年人",
+      "title": "孔子一句话，让我戒掉了20年的讨好型人格",
       "platform": "抖音",
-      "type": "口播金句",
-      "metric": "模拟点赞 1860000"
+      "type": "口播",
+      "metric": "模拟点赞 1870000"
     },
     {
-      "title": "人到中年才懂的六个字：少管、少气、少等",
+      "title": "《易经》中最厉害的一卦，学会它，2024下半年顺风顺水",
       "platform": "抖音",
-      "type": "口播金句",
-      "metric": "模拟点赞 1680000"
+      "type": "干货",
+      "metric": "模拟点赞 1580000"
     }
   ],
-  "adapted_title": "低谷期别硬扛！道德经一句话，让你触底反弹",
-  "report_file": "data/media/reports/guoxue_2026-12-09.md",
+  "adapted_title": "被同事抢功、被老板骂？《道德经》一句话，让他从低谷翻盘",
+  "report_file": "data/media/reports/guoxue_2026-12-10.md",
   "push": {
     "sent": true
   },
