@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-09 23:10:15 UTC",
-  "date": "2026-12-10",
+  "last_run": "2026-12-11 01:14:04 UTC",
+  "date": "2026-12-11",
   "candidates": 5,
   "top3": [
     {
-      "title": "老公要离婚，婆婆骂我败家，我翻开《道德经》念了一句话，全场沉默",
-      "platform": "快手",
-      "type": "剧情",
-      "metric": "模拟点赞 2150000"
-    },
-    {
-      "title": "孔子一句话，让我戒掉了20年的讨好型人格",
+      "title": "易经中最狠的一句话，点醒无数人！",
       "platform": "抖音",
       "type": "口播",
-      "metric": "模拟点赞 1870000"
+      "metric": "模拟点赞 2200000"
     },
     {
-      "title": "《易经》中最厉害的一卦，学会它，2024下半年顺风顺水",
+      "title": "老板用道德经一句话，让员工当场醒悟，反转太解气！",
       "platform": "抖音",
+      "type": "剧情",
+      "metric": "模拟点赞 1800000"
+    },
+    {
+      "title": "黄帝内经：冬天这样睡觉，等于慢性自杀！",
+      "platform": "快手",
       "type": "干货",
-      "metric": "模拟点赞 1580000"
+      "metric": "模拟点赞 1200000"
     }
   ],
-  "adapted_title": "被同事抢功、被老板骂？《道德经》一句话，让他从低谷翻盘",
-  "report_file": "data/media/reports/guoxue_2026-12-10.md",
+  "adapted_title": "道德经最反常识的一句话：越软的人，越赢",
+  "report_file": "data/media/reports/guoxue_2026-12-11.md",
   "push": {
     "sent": true
   },
