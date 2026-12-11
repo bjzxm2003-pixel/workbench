@@ -1,30 +1,30 @@
 {
-  "last_run": "2026-12-09 23:50:22 UTC",
-  "date": "2026-12-10",
+  "last_run": "2026-12-11 02:14:29 UTC",
+  "date": "2026-12-11",
   "real": 0,
   "sim": 5,
   "top3": [
     {
-      "title": "干了8年养老院院长，说几句行业里没人明说的实话",
+      "title": "陪我妈住了7天养老社区，我反而不想让她回家了",
+      "platform": "小红书",
+      "sim": true,
+      "metric": "模拟点赞 152000"
+    },
+    {
+      "title": "干了5年养老院院长，说几句可能得罪同行的大实话",
       "platform": "今日头条",
       "sim": true,
-      "metric": "模拟点赞 156000"
+      "metric": "模拟点赞 121000"
     },
     {
-      "title": "陪72岁奶奶逛了一次菜市场，我才知道老年生活可以这么有劲儿",
+      "title": "退休后和老伴去云南住了两个月，康养旅居没想象中贵",
       "platform": "小红书",
       "sim": true,
-      "metric": "模拟点赞 132000"
-    },
-    {
-      "title": "退休后去云南住了30天，算完账发现康养旅居没想象中贵",
-      "platform": "小红书",
-      "sim": true,
-      "metric": "模拟点赞 98000"
+      "metric": "模拟点赞 97000"
     }
   ],
-  "rewrite_title": "干了8年养老院院长，我含泪说出5个没人敢讲的真相，第3个让所有子女沉默",
-  "report_file": "data/media/reports/silver_2026-12-10.md",
+  "rewrite_title": "陪我妈住了7天养老社区，第5天她说了句话，我当场决定不退房了",
+  "report_file": "data/media/reports/silver_2026-12-11.md",
   "push": {
     "sent": true
   },
