@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 12:10:44",
+  "updated_at": "2026-12-15 07:12:28",
   "source": "20260901国家能源集团2026年9月第一批招标计划发布汇总表.pdf",
   "rows": [
     {
@@ -4239,6 +4239,34 @@
       ],
       "source": "国能e招",
       "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261203/d231b663-718f-4151-9f0c-2a3e21ee34da.html"
+    },
+    {
+      "name": "龙源电力广西龙源新能源有限公司崧高光伏电站9台箱式变压器吊装检修服务项目公开招标（第2次）招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-15",
+      "open_at": "2027-01-04 11:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "光伏"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261215/aebd6721d93443a1bf76bc2d0606d96e.html"
+    },
+    {
+      "name": "黑龙江公司国能宝清煤电化有限公司专职消防队服务（三年）公开招标招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-15",
+      "open_at": "2027-01-04 11:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "煤电"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261215/27887b437ad04adb8329bd12449a0d78.html"
     }
   ]
 }
