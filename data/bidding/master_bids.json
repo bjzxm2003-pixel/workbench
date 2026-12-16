@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:12:28",
+  "updated_at": "2026-12-16 04:36:37",
   "source": "20260901国家能源集团2026年9月第一批招标计划发布汇总表.pdf",
   "rows": [
     {
@@ -4267,6 +4267,20 @@
       ],
       "source": "国能e招",
       "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261215/27887b437ad04adb8329bd12449a0d78.html"
+    },
+    {
+      "name": "龙源电力费县龙源新能源有限公司沂南56.25MW朱田43.75MW风电项目15台风机塔架（混塔）设计及制造公开招标项目招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-16",
+      "open_at": "2027-01-05 14:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "风电"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002001/20261216/cee0808b-1b3e-4883-93c1-49724b87173b.html"
     }
   ]
 }
