@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 04:36:37",
+  "updated_at": "2026-12-18 16:00:06",
   "source": "20260901国家能源集团2026年9月第一批招标计划发布汇总表.pdf",
   "rows": [
     {
@@ -4281,6 +4281,104 @@
       ],
       "source": "国能e招",
       "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002001/20261216/cee0808b-1b3e-4883-93c1-49724b87173b.html"
+    },
+    {
+      "name": "大渡河公司丹巴水电站土建工程施工监理服务公开招标项目招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2027-01-11 10:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "施工"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261218/c3e8480c-723f-4d47-acd8-cf4c862728ea.html"
+    },
+    {
+      "name": "国华投资国华（沧州）综合能源有限公司绿氢绿氨二期项目EPC总承包工程公开招标项目招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2027-01-11 09:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "EPC"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002002/20261218/503ef768-f8c3-466c-b468-bd1aefb7a631.html"
+    },
+    {
+      "name": "哈密化工国家能源集团哈密能源集成创新基地项目（一阶段煤制油工程）煤粉制备、催化剂制备装置EPC总承包公开招标项目（第2次）招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2027-01-08 09:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "EPC"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002002/20261218/1f112e29-3cb5-4e42-a518-68f0a3d4f6e2.html"
+    },
+    {
+      "name": "长源电力青山公司（青山热电、长源一发）2027-2028年度土建防水、承压部件喷涂施工及保温脚手架工程公开招标项目（第2次）招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2027-01-07 11:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "施工"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002002/20261218/66b7e827-80cf-429a-aa69-7ca58edd8621.html"
+    },
+    {
+      "name": "河南公司民权公司火电储能联合调频EPC总承包公开招标项目招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2027-01-07 16:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "EPC"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002002/20261218/51d63315-ed04-4102-807a-f93359b46698.html"
+    },
+    {
+      "name": "数科公司国能信控技术股份有限公司承揽2026年多项目打捆采购（云南丙坡、旧市光伏电站、云南新能源谢腊、绿茵塘电站项目）集控场站监测与接入实施等服务公开招标招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2026-12-29 09:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "光伏"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261218/e10cd6249a244742adc7b3587e9a6364.html"
+    },
+    {
+      "name": "福建公司泉州电厂三期2×660MW扩建工程特殊消防及火灾报警系统EPC项目公开招标项目招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-18",
+      "open_at": "2027-01-07 09:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "EPC"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002002/20261218/63f2f789-33f6-4b84-b029-b2490108152c.html"
     }
   ]
 }
