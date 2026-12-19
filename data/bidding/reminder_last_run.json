@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-18 06:22:51 UTC",
-  "as_of": "2026-12-18",
-  "remind_date": "2026-12-19",
+  "last_run": "2026-12-19 06:00:18 UTC",
+  "as_of": "2026-12-19",
+  "remind_date": "2026-12-20",
   "count": 0,
   "names": [],
-  "master_total": 318,
+  "master_total": 325,
   "push": {
     "sent": false,
     "reason": "明日无开标项目，不打扰"
