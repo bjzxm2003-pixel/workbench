@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-19 13:55:03 UTC",
-  "date": "2026-12-19",
+  "last_run": "2026-12-20 14:08:49 UTC",
+  "date": "2026-12-20",
   "candidates": 5,
   "top3": [
     {
-      "title": "《易经》最狠的一句话，渡了无数人",
-      "platform": "抖音",
-      "type": "口播",
-      "metric": "模拟点赞 2150000"
-    },
-    {
-      "title": "《黄帝内经》四季养生法，做到一条就赚了",
-      "platform": "抖音",
-      "type": "干货",
-      "metric": "模拟点赞 1250000"
-    },
-    {
-      "title": "老公非要辞职创业，妻子只说了《道德经》三个字",
+      "title": "饭桌上儿子一句话，亲爹当场掀桌：书都白读了！看完沉默了",
       "platform": "快手",
-      "type": "剧情",
-      "metric": "模拟点赞 880000"
+      "type": "场景演绎",
+      "metric": "模拟点赞 2180000"
+    },
+    {
+      "title": "为什么你越努力越穷？易经早说透了：不是命不好，是顺序反了",
+      "platform": "抖音",
+      "type": "口播金句",
+      "metric": "模拟点赞 1890000"
+    },
+    {
+      "title": "儿媳妇把婆婆赶出家门，三天后跪求回来，只因墙上这幅字",
+      "platform": "快手",
+      "type": "剧情反转",
+      "metric": "模拟点赞 1240000"
     }
   ],
-  "adapted_title": "《道德经》最柔的一句话，点醒了无数职场人",
-  "report_file": "data/media/reports/guoxue_2026-12-19.md",
+  "adapted_title": "饭桌上员工一句话，老板当场沉默！《道德经》早就说透了",
+  "report_file": "data/media/reports/guoxue_2026-12-20.md",
   "push": {
     "sent": true
   },
