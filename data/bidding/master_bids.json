@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 15:15:39",
+  "updated_at": "2026-12-26 15:58:07",
   "source": "20260901国家能源集团2026年9月第一批招标计划发布汇总表.pdf",
   "rows": [
     {
@@ -4407,6 +4407,22 @@
       ],
       "source": "国能e招",
       "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002003/20261219/dd1dc31f-fb1c-4e4f-a30e-f916a785a727.html"
+    },
+    {
+      "name": "国华投资国华（江苏）风电有限公司国华东台竹根沙Z1风光同场海上光伏试点项目光伏场区及海上升压站PC总承包工程公开招标项目招标公告",
+      "expect_publish": "",
+      "publish_at": "2026-12-26",
+      "open_at": "2027-01-18 09:00",
+      "bidder": "",
+      "status": "",
+      "remark": "",
+      "keywords": [
+        "PC",
+        "风电",
+        "光伏"
+      ],
+      "source": "国能e招",
+      "url": "https://www.chnenergybidding.com.cn/bidweb/001/001002/001002002/20261226/32b20c4d-9cd2-4b9e-b546-7b6891d2edce.html"
     }
   ]
 }
