@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-26 14:44:20 UTC",
-  "date": "2026-12-26",
+  "last_run": "2026-12-27 15:08:57 UTC",
+  "date": "2026-12-27",
   "candidates": 5,
   "top3": [
     {
-      "title": "亲戚借钱不还，我用《易经》一句话让他当场转账",
+      "title": "老公天天应酬，老婆用道德经一句话让他准时回家",
       "platform": "快手",
-      "type": "剧情反转",
-      "metric": "模拟点赞 2140000"
+      "type": "剧情",
+      "metric": "模拟点赞 2100000"
     },
     {
-      "title": "《论语》里最扎心的6个字，成年人越早读懂越好",
+      "title": "易经最狠的一句话，读懂少走十年弯路",
       "platform": "抖音",
-      "type": "口播金句",
-      "metric": "模拟点赞 1680000"
+      "type": "口播",
+      "metric": "模拟点赞 1850000"
     },
     {
-      "title": "真正厉害的人，都不跟这3种人争，这是《道德经》教的活法",
-      "platform": "抖音",
-      "type": "口播金句",
-      "metric": "模拟点赞 1340000"
+      "title": "孩子顶嘴时，孔子这句话比吼一万句都管用",
+      "platform": "快手",
+      "type": "场景演绎",
+      "metric": "模拟点赞 1200000"
     }
   ],
-  "adapted_title": "合伙人想散伙，我靠《道德经》一句话让他主动降薪留下",
-  "report_file": "data/media/reports/guoxue_2026-12-26.md",
+  "adapted_title": "创业三年亏损，他用易经一句话砍掉80%业务，半年后利润翻倍！",
+  "report_file": "data/media/reports/guoxue_2026-12-27.md",
   "push": {
     "sent": true
   },
