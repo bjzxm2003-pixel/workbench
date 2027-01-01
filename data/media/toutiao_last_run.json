@@ -1,41 +1,49 @@
 {
-  "last_run": "2026-12-31 21:09:56 UTC",
-  "date": "2027-01-01",
-  "hot_hits": 1,
+  "last_run": "2027-01-01 21:32:04 UTC",
+  "date": "2027-01-02",
+  "hot_hits": 6,
   "articles_verified": 12,
   "recent_48h": 1,
   "topics": {
     "guoxue": [
-      "越忙越穷的人，都缺范蠡这条思路",
-      "焦虑的人，多半是总在向外找答案",
-      "赚不到钱，可能先输在“信”字上"
+      "没本金没人脉，普通人翻身先做对一件事",
+      "越没钱越焦虑？《大学》早就说透了生财之道",
+      "总想等好时机"
     ],
     "silver": [
-      "苹果升血糖？中老年吃水果记住3点",
-      "入秋后膝盖发僵？每天10分钟这样动",
-      "银发出行别只顾玩，这3样小物要带"
+      "男人过50，这3个“虚”别硬扛",
+      "骨头脆不脆，看这2个小动作",
+      "入秋后睡不好，试试老祖宗的法子"
     ]
   },
   "article_titles": {
     "guoxue": [
-      "越忙越穷？范蠡这句话说透了",
-      "焦虑的人，多半是总在向外找答案",
-      "赚不到钱，可能先输在这个“信”字上"
+      "没本金没人脉，普通人翻身先做对一件事",
+      "越没钱越焦虑？《大学》早说透生财之道",
+      "总想等好时机？王阳明早说透了"
     ],
     "silver": [
-      "苹果升血糖？中老年吃水果记住3点",
-      "入秋膝盖发僵？每天10分钟这样动",
-      "银发出行别只顾玩，这3样小物要带"
+      "男人过50，这3个“虚”别硬扛",
+      "骨头脆不脆，看这2个小动作",
+      "入秋后睡不好老祖宗的顺时法子在家就能做"
     ]
   },
-  "report_file": "data/media/reports/toutiao_copy_2027-01-01.md",
-  "csv_file": "data/media/reports/toutiao_data_2027-01-01.csv",
+  "report_file": "data/media/reports/toutiao_copy_2027-01-02.md",
+  "csv_file": "data/media/reports/toutiao_data_2027-01-02.csv",
   "push": {
     "sent": true
   },
   "blocked": 0,
   "blocked_items": [],
-  "needs_review": 0,
-  "needs_review_items": [],
+  "needs_review": 1,
+  "needs_review_items": [
+    {
+      "kind": "主题",
+      "track": "guoxue",
+      "title": "总想等好时机",
+      "width": 6,
+      "reason": "主题标题 6 字，不在 8-20 字内"
+    }
+  ],
   "note": "本任务不输出互动量：平台不公开"
 }
